@@ -11,9 +11,9 @@ assets/index-lZ-Qx8bH.css       # style gốc
 models/scene.glb                # model 3D preview iOS
 models/aimchar.glb              # model 3D preview AIM
 logo.png, favicon-*.png, apple-touch-icon.png, ic-apple.svg, ic-android.svg
-.github/workflows/pages.yml     # workflow deploy GitHub Pages
-.nojekyll
 ```
+
+Bản đang chạy: https://kobthaha.github.io/izc-modskin/
 
 ## Đã vá những gì
 
@@ -27,16 +27,9 @@ logo.png, favicon-*.png, apple-touch-icon.png, ic-apple.svg, ic-android.svg
 
 ## Deploy lên GitHub Pages
 
-Cách 1 — tự động (workflow có sẵn):
-
-1. Tạo repo mới trên GitHub, push toàn bộ thư mục này lên nhánh `main`.
-2. Vào **Settings → Pages → Build and deployment → Source**, chọn **GitHub Actions**.
-3. Push xong workflow `Deploy to GitHub Pages` chạy → web ở `https://<username>.github.io/<repo>/`.
-
-Cách 2 — khỏi cần Actions:
-
-1. Push code lên GitHub.
-2. **Settings → Pages → Source: Deploy from a branch → main / (root) → Save**.
+1. Push code lên GitHub (nhánh `main`).
+2. Vào **Settings → Pages → Build and deployment → Source: Deploy from a branch → main / (root) → Save**.
+3. Đợi build xong → web ở `https://<username>.github.io/<repo>/`.
 
 Lưu ý: file phải nằm ở **root repo** (hoặc trỏ Pages tới thư mục chứa nó). Hash route hoạt động sẵn: `#ios`, `#adr`, `#aim`, mặc định là `#ios`.
 
